@@ -60,3 +60,40 @@ body.exam-on #app{max-width:none;padding:12px 24px}
 .kbhint{color:#94a3b8;margin:6px 0}
 #exw{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:90;display:flex;align-items:center;justify-content:center;text-align:center}
 #exw .box{background:#1e293b;padding:26px;border-radius:14px;max-width:480px}
+body{-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+button,.opt,label{touch-action:manipulation}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+body.adm .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.grid4{grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr))}
+#ov .box,#cover .box,#exw .box{width:calc(100% - 32px)}
+.due{font-size:.88em;margin:6px 0;color:#93c5fd}.due.soon{color:#fbbf24;font-weight:700}.due.over{color:#fca5a5;font-weight:700}
+details.rules summary{cursor:pointer;list-style-position:inside}details.rules[open] summary{margin-bottom:4px}
+.todo{border:1px solid #38bdf8}.todo .trow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 4px;border-top:1px solid #334155;cursor:pointer}.todo .trow:hover{background:#0f172a}.todo .trow .due{margin:0;text-align:right}
+.duebox{border-top:1px solid #334155;margin-top:10px;padding-top:8px}
+.duegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px}.duegrid label{font-size:.9em;padding:0}
+.qk{margin:2px 0 6px}.qk button{padding:4px 9px;margin:2px;font-size:.8em}
+.mob,.swhint{display:none}
+.exsub{margin-left:auto}
+@media(max-width:1100px){.exwrap{grid-template-columns:minmax(0,1fr) 240px}.pal{grid-template-columns:repeat(5,1fr)}}
+@media(pointer:coarse){.kbhint{display:none}.swhint{display:block;color:#94a3b8;margin:6px 0}.pal button{padding:9px 0}.opt{min-height:64px}}
+@media(max-width:760px){
+ #app,body.adm #app,body.exam-on #app{padding:10px}
+ header button{padding:7px 10px;font-size:.88em}
+ input,textarea,select{font-size:16px}
+ .card,article,.q{padding:12px}
+ .exwrap{grid-template-columns:1fr;gap:10px}
+ .exhead{gap:6px;padding:6px 0;z-index:8}.exhead .tag{font-size:.75em}.exhead .idt{display:none}.exhead button{padding:7px 10px}
+ .dl{display:none}
+ .mob{display:inline-block;margin-left:auto}.exsub{margin-left:0}
+ .qcard{padding:14px;min-height:0;font-size:1em}.qtext{font-size:1.05em}
+ .opt{height:auto;min-height:58px;padding:8px 10px}.opt .ot{max-height:none;overflow:visible}
+ .qnav{position:sticky;bottom:0;z-index:6;background:#0f172a;padding:8px 0;margin-top:8px;border-top:1px solid #334155}
+ .qnav button{flex:1;padding:11px 6px}#bflag{flex:0 0 auto;font-size:.85em}
+ .palbox{position:static}.pal{grid-template-columns:repeat(auto-fill,minmax(44px,1fr));max-height:none}
+ .tabs,body.adm .tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+ .tabs button{flex:0 0 auto}
+ body.adm .sc{max-height:calc(100vh - 150px)}
+ .big{font-size:1.6rem}
+ #wm{font-size:15px;gap:50px 60px}
+ .todo .trow{flex-direction:column;align-items:flex-start}.todo .trow .due{text-align:left}
+}

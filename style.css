@@ -36,3 +36,27 @@ body.exam-on #app{max-width:1000px}
 @media print{body.exam-on #app,body.exam-on #wm{display:none!important}}
 .kv small{color:#94a3b8}
 #netbar{position:fixed;left:0;right:0;bottom:0;background:#92400e;color:#fff;padding:8px 14px;z-index:80;text-align:center;font-size:.9em}
+body.adm #app{max-width:none;padding:14px 24px}
+body.adm .tabs{position:sticky;top:0;z-index:20;background:#0f172a;padding:8px 0;margin:0 0 8px}
+body.adm .tabs button{padding:8px 12px}
+body.adm .grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+body.adm .sc{max-height:calc(100vh - 230px)}
+body.adm .sc table th{position:sticky;top:0;background:#1e293b;z-index:2}
+@media print{body.adm #app{padding:0}body.adm .sc{max-height:none}}
+#app{max-width:1280px}
+body.exam-on #app{max-width:none;padding:12px 24px}
+.exwrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media(max-width:900px){.exwrap{grid-template-columns:1fr}}
+.qcard{background:#1e293b;border-radius:12px;padding:22px 24px;font-size:1.08em;min-height:320px}
+.qnum{color:#94a3b8;font-size:.85em;margin-bottom:6px}
+.qtext{font-size:1.12em;font-weight:600;margin-bottom:14px}
+.paged .q{display:none}.paged .q.cur{display:block}
+.qnav{display:flex;justify-content:space-between;gap:8px;margin-top:12px}
+.palbox{background:#1e293b;border-radius:12px;padding:14px;position:sticky;top:70px}
+.pal{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:8px 0;max-height:52vh;overflow:auto}
+.pal button{padding:6px 0;margin:0;background:#334155;color:#e2e8f0;font-size:.85em;min-width:0}
+.pal button.ans{background:#166534}.pal button.flag{outline:2px solid #fbbf24;outline-offset:-2px}.pal button.cur{background:#2563eb!important;color:#fff}
+.lg{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;margin:0 2px 0 8px;background:#334155}.lg.ans{background:#166534}.lg.flag{outline:2px solid #fbbf24}.lg.cur{background:#2563eb}
+.kbhint{color:#94a3b8;margin:6px 0}
+#exw{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:90;display:flex;align-items:center;justify-content:center;text-align:center}
+#exw .box{background:#1e293b;padding:26px;border-radius:14px;max-width:480px}

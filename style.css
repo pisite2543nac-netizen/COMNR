@@ -113,3 +113,26 @@ h1,h2,h3,.exhead b,header b{font-family:var(--font-h)}#tm{font-family:var(--font
 .sw-classic{background:linear-gradient(135deg,#0f172a 50%,#38bdf8 51%)}
 .sw-admin-matrix{background:repeating-linear-gradient(90deg,#000300 0 7px,#00ff41 7px 8px,#000300 8px 14px,#00a82d 14px 15px)}.sw-admin-dark{background:linear-gradient(135deg,#0d1117 50%,#161b22 51% 70%,#58a6ff 71%)}
 .uibtn{width:100%;margin-top:4px;font-size:.88em}
+.exrules{max-width:900px;margin:12px auto;line-height:1.7}
+.exrules h3{margin:16px 0 4px;color:var(--accent)}
+.exrules ul{margin:0;padding-left:22px}
+.exrules li{margin:3px 0}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:10px 0}
+.rgrid>div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:center}
+.rgrid small{display:block;opacity:.75}
+.rgrid b{font-size:1.15em}
+.rwarn{border:1px solid var(--danger);border-radius:10px;padding:10px;margin:10px 0}
+.rnote{opacity:.85;font-size:.92em}
+.racc{display:flex;gap:10px;align-items:flex-start;margin:16px 0 10px;padding:10px;border:1px dashed var(--line);border-radius:10px;cursor:pointer}
+.racc input{width:20px;height:20px;flex:none;margin-top:3px}
+.rpin{display:block;margin:12px 0}
+.rpin input{display:block;margin-top:6px;max-width:240px;font-size:1.2em;letter-spacing:3px}
+#exgo:disabled{opacity:.45;cursor:not-allowed}
+#kbtip{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--danger);color:#fff;padding:10px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:60;font-weight:600}
+#kbtip.on{opacity:1;transform:translate(-50%,0)}
+.exctl{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:10px 0 4px}
+.exctl button{padding:8px 12px;font-size:.9em;min-height:40px}
+.exctl .fsz{display:inline-flex;gap:4px;margin-left:6px}
+#paper .qtext{font-size:calc(1.12em * var(--exfs,1))}
+#paper .opt .ot{font-size:calc(.95rem * var(--exfs,1))}
+@media(max-width:760px){.exctl button{flex:1 1 30%;padding:8px 6px}.exctl .fsz{flex:1 1 100%;justify-content:center;margin:0}}

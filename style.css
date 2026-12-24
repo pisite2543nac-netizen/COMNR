@@ -212,3 +212,6 @@ table.wst td.wsc button{padding:2px 8px;font-size:.85em;margin-top:3px}
 .printable .fcs{fill:#fff;stroke:#000}.printable .fctx,.printable .fclt{fill:#000}.printable .fcln{stroke:#000}.printable .fcah{fill:#000}
 @media(max-width:760px){.fcbar button span{display:none}.fcbar button{padding:5px 7px}}
 .rtbox{margin-top:10px;padding:10px;border:1px dashed var(--warn);border-radius:10px}
+.banbox{margin-top:10px;padding:10px;border:1px solid var(--danger);border-radius:10px;background:color-mix(in srgb,var(--danger) 8%,transparent)}
+.banrow{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 0;border-top:1px dashed var(--line)}
+.banrow:first-of-type{border-top:none}

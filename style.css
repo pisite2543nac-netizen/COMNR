@@ -211,3 +211,4 @@ table.wst td.wsc button{padding:2px 8px;font-size:.85em;margin-top:3px}
 .fchelp .fcic{width:56px;height:30px}
 .printable .fcs{fill:#fff;stroke:#000}.printable .fctx,.printable .fclt{fill:#000}.printable .fcln{stroke:#000}.printable .fcah{fill:#000}
 @media(max-width:760px){.fcbar button span{display:none}.fcbar button{padding:5px 7px}}
+.rtbox{margin-top:10px;padding:10px;border:1px dashed var(--warn);border-radius:10px}
